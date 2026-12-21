@@ -1,12 +1,12 @@
 {
- "checkedAt": "2026-12-14T09:17:19.298Z",
+ "checkedAt": "2026-12-21T00:03:24.533Z",
  "total": 651,
  "counts": {
   "ok": 625,
   "gone": 22,
-  "error": 2,
   "maint": 1,
-  "refused": 1
+  "refused": 1,
+  "error": 2
  },
  "problems": [
   {
@@ -97,6 +97,18 @@
    "used": [
     {
      "page": "11227",
+     "qid": "Q64"
+    }
+   ]
+  },
+  {
+   "url": "https://www.kaigokensaku.mhlw.go.jp/15/index.php?action_kouhyou_detail_004_kihon=true&JigyosyoCd=1565490008-00&ServiceCd=130",
+   "kind": "maint",
+   "status": 503,
+   "since": "2026-12-14T09:17:19.298Z",
+   "used": [
+    {
+     "page": "15385",
      "qid": "Q64"
     }
    ]
@@ -325,7 +337,7 @@
      "qid": "Q49"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.harp.lg.jp/opendata/dataset/1881/resource/4980/012092_%E5%A4%95%E5%BC%B5%E5%B8%82_%E9%81%BF%E9%9B%A3%E6%89%80%E3%80%81%E9%81%BF%E9%9B%A3%E5%A0%B4%E6%89%80.csv": {
    "kind": "ok",
@@ -337,7 +349,7 @@
      "qid": "Q01"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/19/1783.html": {
    "kind": "ok",
@@ -349,7 +361,7 @@
      "qid": "Q02"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/19/6568.html": {
    "kind": "ok",
@@ -361,7 +373,7 @@
      "qid": "Q03"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/19/1792.html": {
    "kind": "ok",
@@ -373,7 +385,7 @@
      "qid": "Q04"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/1573.html": {
    "kind": "ok",
@@ -385,20 +397,20 @@
      "qid": "Q18"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/": {
    "kind": "ok",
    "status": 200,
-   "hash": "70689da5a0a5661f",
+   "hash": "024540e899b04190",
    "used": [
     {
      "page": "01209",
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.police.pref.hokkaido.lg.jp/info/seian/bouhanapuri/bouhan_apuri.html": {
    "kind": "ok",
@@ -410,7 +422,7 @@
      "qid": "Q43"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/1536.html": {
    "kind": "ok",
@@ -422,7 +434,7 @@
      "qid": "Q63"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/1530.html": {
    "kind": "ok",
@@ -434,20 +446,20 @@
      "qid": "Q69"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/1578.html": {
    "kind": "ok",
    "status": 200,
-   "hash": "a1af4e554fd62190",
+   "hash": "2bdb55730229296e",
    "used": [
     {
      "page": "01209",
      "qid": "Q74"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-11-23T01:17:15.596Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/1540.html": {
    "kind": "ok",
@@ -459,7 +471,7 @@
      "qid": "Q78"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/1544.html": {
    "kind": "ok",
@@ -471,7 +483,7 @@
      "qid": "Q79"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/life/1/4/17/": {
    "kind": "ok",
@@ -483,7 +495,7 @@
      "qid": "Q05"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/9/1504.html": {
@@ -496,7 +508,7 @@
      "qid": "Q06"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/site/userguide/2903.html": {
    "kind": "ok",
@@ -508,7 +520,7 @@
      "qid": "Q08"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/2/1062.html": {
    "kind": "ok",
@@ -524,7 +536,7 @@
      "qid": "Q11"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/site/kanko/9237.html": {
    "kind": "ok",
@@ -540,7 +552,7 @@
      "qid": "Q10"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/site/kanko/6241.html": {
    "kind": "ok",
@@ -552,7 +564,7 @@
      "qid": "Q10"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/site/risuta/1661.html": {
    "kind": "ok",
@@ -564,7 +576,7 @@
      "qid": "Q10"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/19/10893.html": {
    "kind": "ok",
@@ -580,7 +592,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/6/1333.html": {
    "kind": "ok",
@@ -592,7 +604,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/site/tiikikoutuu/5999.html": {
    "kind": "ok",
@@ -604,7 +616,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/6/": {
    "kind": "ok",
@@ -616,21 +628,21 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.city.yubari.lg.jp/life/5/20/79/": {
    "kind": "ok",
    "status": 200,
-   "hash": "fdd41aee94b2576b",
+   "hash": "1a12b00c61b3a2b7",
    "used": [
     {
      "page": "01209",
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/11/9939.html": {
    "kind": "ok",
@@ -642,12 +654,12 @@
      "qid": "Q17"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/calendar/": {
    "kind": "ok",
    "status": 200,
-   "hash": "c4ee198c9ef89cad",
+   "hash": "6453ec41686f4475",
    "used": [
     {
      "page": "01209",
@@ -658,13 +670,13 @@
      "qid": "Q21"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/2/10247.html": {
    "kind": "ok",
    "status": 200,
-   "hash": "ba1dfac1934357ab",
+   "hash": "a8be1b4bd0147044",
    "used": [
     {
      "page": "01209",
@@ -675,8 +687,8 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/6/1303.html": {
    "kind": "ok",
@@ -688,7 +700,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/uploaded/attachment/2207.pdf": {
    "kind": "ok",
@@ -700,7 +712,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/9/1513.html": {
    "kind": "ok",
@@ -712,7 +724,7 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/2/1064.html": {
    "kind": "ok",
@@ -724,7 +736,7 @@
      "qid": "Q38"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.city.yubari.lg.jp/site/kanko/1172.html": {
@@ -741,7 +753,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/site/kanko/1180.html": {
    "kind": "ok",
@@ -753,7 +765,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.police.pref.hokkaido.lg.jp/intro/syozai/syozai.html": {
    "kind": "ok",
@@ -765,7 +777,7 @@
      "qid": "Q42"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://jsite.mhlw.go.jp/hokkaido-hellowork/newpage_00433.html": {
    "kind": "ok",
@@ -777,7 +789,7 @@
      "qid": "Q44"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/10906.html": {
@@ -793,7 +805,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-12-14T09:17:19.298Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/1562.html": {
@@ -806,7 +818,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/1570.html": {
    "kind": "ok",
@@ -818,7 +830,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/life/3/14/57/": {
    "kind": "ok",
@@ -830,7 +842,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/site/kanko/1197.html": {
    "kind": "ok",
@@ -842,7 +854,7 @@
      "qid": "Q47"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/19/9857.html": {
    "kind": "ok",
@@ -854,7 +866,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/8661.html": {
    "kind": "ok",
@@ -866,7 +878,7 @@
      "qid": "Q51"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/11/1634.html": {
    "kind": "ok",
@@ -878,19 +890,20 @@
      "qid": "Q54"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/7/": {
    "kind": "ok",
    "status": 200,
-   "hash": "d19d0a58a9f12164",
+   "hash": "a853f72933067d7e",
    "used": [
     {
      "page": "01209",
      "qid": "Q55"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/8/": {
    "kind": "ok",
@@ -902,7 +915,7 @@
      "qid": "Q56"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/9/8058.html": {
@@ -915,7 +928,7 @@
      "qid": "Q57"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/1581.html": {
    "kind": "ok",
@@ -931,7 +944,7 @@
      "qid": "Q60"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/1580.html": {
    "kind": "ok",
@@ -943,7 +956,7 @@
      "qid": "Q60"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/1582.html": {
    "kind": "ok",
@@ -959,7 +972,7 @@
      "qid": "Q73"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/site/risuta/3482.html": {
    "kind": "ok",
@@ -975,7 +988,7 @@
      "qid": "Q73"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/1587.html": {
    "kind": "ok",
@@ -987,7 +1000,7 @@
      "qid": "Q75"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/14/1697.html": {
    "kind": "ok",
@@ -999,7 +1012,7 @@
      "qid": "Q77"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/19/1793.html": {
    "kind": "ok",
@@ -1011,7 +1024,7 @@
      "qid": "Q12"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/10/7588.html": {
    "kind": "ok",
@@ -1027,7 +1040,7 @@
      "qid": "Q19"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/11/1658.html": {
    "kind": "ok",
@@ -1039,7 +1052,7 @@
      "qid": "Q19"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/life/1/5/23/": {
    "kind": "ok",
@@ -1055,12 +1068,12 @@
      "qid": "Q19"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "276a072aec7cf53c",
+   "hash": "e4934c9e1afcfe40",
    "used": [
     {
      "page": "01209",
@@ -1071,20 +1084,21 @@
      "card": "c0030"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/7/1399.html": {
    "kind": "ok",
    "status": 200,
-   "hash": "4d30bc84fb35b99c",
+   "hash": "a8b27a92d7e39774",
    "used": [
     {
      "page": "01209",
      "qid": "Q25"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/11/1619.html": {
    "kind": "ok",
@@ -1096,7 +1110,7 @@
      "qid": "Q66"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/9/1511.html": {
    "kind": "ok",
@@ -1108,7 +1122,7 @@
      "qid": "Q34"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/9/1484.html": {
    "kind": "ok",
@@ -1120,7 +1134,7 @@
      "qid": "Q35"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/uploaded/attachment/6045.pdf": {
    "kind": "ok",
@@ -1132,7 +1146,7 @@
      "qid": "Q64"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/soshiki/11/1589.html": {
    "kind": "ok",
@@ -1144,7 +1158,7 @@
      "qid": "Q32"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.yubari.lg.jp/site/risuta/1734.html": {
    "kind": "ok",
@@ -1156,7 +1170,7 @@
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s004/anzen/050/010/010/20200827140119.html": {
    "kind": "ok",
@@ -1172,7 +1186,7 @@
      "qid": "Q32"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.town.oizumi.gunma.jp/s004/anzen/060/170/20200828141906.html": {
@@ -1197,7 +1211,7 @@
      "qid": "Q52"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s004/gyosei/010/010/020/20200903104414.html": {
    "kind": "ok",
@@ -1209,7 +1223,7 @@
      "qid": "Q03"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s004/anzen/050/050/20200827165944.html": {
    "kind": "ok",
@@ -1225,7 +1239,7 @@
      "qid": "Q43"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-10T07:01:39.594Z"
   },
   "https://www.town.oizumi.gunma.jp/s024/kurashi/010/010/090/20200723200709.html": {
@@ -1238,7 +1252,7 @@
      "qid": "Q05"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s017/kurashi/020/050/030/20200804203647.html": {
    "kind": "ok",
@@ -1250,7 +1264,7 @@
      "qid": "Q06"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s014/kurashi/010/010/010/20200730120027.html": {
    "kind": "ok",
@@ -1266,7 +1280,7 @@
      "qid": "Q40"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s005/gyosei/010/010/140/20220218115627.html": {
    "kind": "ok",
@@ -1278,7 +1292,7 @@
      "qid": "Q09"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s020/kanko/010/030/20200825133615.html": {
    "kind": "ok",
@@ -1290,7 +1304,7 @@
      "qid": "Q10"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s006/gyosei/020/040/1287974347-3.html": {
    "kind": "ok",
@@ -1302,7 +1316,7 @@
      "qid": "Q11"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s017/kurashi/030/020/030/20200804170449.html": {
    "kind": "ok",
@@ -1314,7 +1328,7 @@
      "qid": "Q15"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s016/kenko/010/020/030/20200822202636.html": {
    "kind": "ok",
@@ -1326,7 +1340,7 @@
      "qid": "Q16"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s006/gyosei/010/020/020/oizumi980_kodomokateisenta.pdf": {
    "kind": "ok",
@@ -1338,7 +1352,7 @@
      "qid": "Q17"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s015/kenko/010/010/040/20200727133358.html": {
    "kind": "ok",
@@ -1354,7 +1368,7 @@
      "qid": "Q64"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s024/kurashi/030/020/100/20220319124247.html": {
    "kind": "ok",
@@ -1370,7 +1384,7 @@
      "qid": "Q19"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.oizumi.gunma.jp/s031/map/010/20200707183053.html": {
@@ -1387,7 +1401,7 @@
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s040/map/060/20200701144209.html": {
    "kind": "ok",
@@ -1399,7 +1413,7 @@
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s040/map/040/20200630231658.html": {
    "kind": "ok",
@@ -1415,7 +1429,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s040/map/120/20200703135124.html": {
    "kind": "ok",
@@ -1427,7 +1441,7 @@
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s040/map/110/20200703133441.html": {
    "kind": "ok",
@@ -1439,7 +1453,7 @@
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s008/gyosei/020/010/800/20260422182503.html": {
    "kind": "ok",
@@ -1455,7 +1469,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s005/gyosei/010/020/030/20260406/dai3kijisshikeikaku2kibanseibi.pdf": {
    "kind": "ok",
@@ -1475,7 +1489,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s017/gyosei/010/010/010/R0810gaikokuzin.pdf": {
    "kind": "gone",
@@ -1486,7 +1500,7 @@
      "qid": "Q30"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-10T07:01:39.594Z"
   },
   "https://www.town.oizumi.gunma.jp/department/20200707153849.html": {
@@ -1499,7 +1513,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s014/kurashi/010/010/20250328140036.html": {
    "kind": "ok",
@@ -1511,7 +1525,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s014/kenko/010/010/200/20200803094355.html": {
    "kind": "ok",
@@ -1527,7 +1541,7 @@
      "qid": "Q46"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s014/kenko/010/010/050/20200730130419.html": {
    "kind": "ok",
@@ -1539,7 +1553,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s014/kenko/010/010/370/20250319170138.html": {
    "kind": "ok",
@@ -1551,7 +1565,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/g001/060/090/20260901gijinitteishin.pdf": {
    "kind": "ok",
@@ -1571,7 +1585,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s006/gyosei/010/020/190/20200827185513.html": {
    "kind": "ok",
@@ -1587,7 +1601,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.oizumi.gunma.jp/s006/gyosei/010/020/020/oizumi974.pdf": {
@@ -1600,7 +1614,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s004/anzen/060/CONT000000000000017826.pdf": {
    "kind": "ok",
@@ -1612,7 +1626,7 @@
      "qid": "Q32"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s017/kurashi/020/030/100/20200805204253.html": {
    "kind": "ok",
@@ -1624,7 +1638,7 @@
      "qid": "Q34"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s017/kurashi/020/010/020/20200804212514.html": {
    "kind": "ok",
@@ -1636,7 +1650,7 @@
      "qid": "Q35"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s017/kurashi/020/040/050/20200805203252.html": {
    "kind": "ok",
@@ -1648,19 +1662,20 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s018/kurashi/010/020/090/20200821170302.html": {
    "kind": "ok",
    "status": 200,
-   "hash": "b4a8475111536fca",
+   "hash": "4b510b4cd6e10c8e",
    "used": [
     {
      "page": "10524",
      "qid": "Q37"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s003/kurashi/020/020/010/20200811135511.html": {
    "kind": "ok",
@@ -1672,7 +1687,7 @@
      "qid": "Q38"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s032/kanko/040/010/20210202110007.html": {
    "kind": "ok",
@@ -1688,7 +1703,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s032/kanko/040/040/20220111114256.html": {
    "kind": "ok",
@@ -1700,7 +1715,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s006/gyosei/020/070/1287993566-3.html": {
    "kind": "ok",
@@ -1712,7 +1727,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s020/qa/010/010/030/20200725151101.html": {
    "kind": "ok",
@@ -1724,7 +1739,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s007/qa/020/020/010/20200714165211.html": {
    "kind": "ok",
@@ -1736,7 +1751,7 @@
      "qid": "Q08"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.soumu.go.jp/main_content/000612577.pdf": {
    "kind": "ok",
@@ -1752,7 +1767,7 @@
      "qid": "Q59"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s004/anzen/060/300/20240829152035.html": {
    "kind": "gone",
@@ -1767,7 +1782,7 @@
      "qid": "Q21"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-16T00:34:17.097Z"
   },
   "https://www.town.oizumi.gunma.jp/s016/kenko/010/070/20201222110047.html": {
@@ -1780,7 +1795,7 @@
      "qid": "Q48"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://jsite.mhlw.go.jp/gunma-roudoukyoku/hw/h_map/h_map07.html": {
    "kind": "ok",
@@ -1792,7 +1807,7 @@
      "qid": "Q44"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.oizumi.gunma.jp/s016/kenko/010/010/020/20200915090552.html": {
@@ -1809,7 +1824,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s016/kenko/010/060/210/20210826194556.html": {
    "kind": "ok",
@@ -1821,7 +1836,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s016/kenko/010/060/170/20200817224904.html": {
    "kind": "ok",
@@ -1833,7 +1848,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s016/kenko/010/060/300/20210826194556.html": {
    "kind": "ok",
@@ -1845,7 +1860,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s018/kenko/020/010/010/R6tokuteikennsinnannnai2.pdf": {
    "kind": "ok",
@@ -1857,7 +1872,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s024/kurashi/020/010/20200727130746.html": {
    "kind": "ok",
@@ -1869,7 +1884,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s030/kosodate/010/010/050/20200826145316.html": {
    "kind": "ok",
@@ -1881,7 +1896,7 @@
      "qid": "Q54"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/department/index.html": {
    "kind": "ok",
@@ -1893,7 +1908,7 @@
      "qid": "Q55"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s025/kurashi/020/020/210/20200814150558.html": {
    "kind": "ok",
@@ -1905,7 +1920,7 @@
      "qid": "Q56"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s024/kurashi/020/110/20200727195400.html": {
    "kind": "ok",
@@ -1917,7 +1932,7 @@
      "qid": "Q58"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s030/kosodate/010/010/090/20200826152923.html": {
    "kind": "ok",
@@ -1929,20 +1944,19 @@
      "qid": "Q61"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s024/kurashi/030/030/010/20200728214344.html": {
-   "kind": "error",
-   "status": "network",
+   "kind": "ok",
+   "status": 200,
+   "hash": "e8451c83a8a548e5",
    "used": [
     {
      "page": "10524",
      "qid": "Q57"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "since": "2026-12-14T09:17:19.298Z",
-   "streak": 1
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s042/04/030/010/20200814201224.html": {
    "kind": "ok",
@@ -1954,7 +1968,7 @@
      "qid": "Q60"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s006/gyosei/010/020/170/oizumi949.pdf": {
    "kind": "ok",
@@ -1966,7 +1980,7 @@
      "qid": "Q66"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s027/kosodate/020/080/20220719102528.html": {
    "kind": "ok",
@@ -1978,7 +1992,7 @@
      "qid": "Q53"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s015/kenko/010/010/020/20200722111952.html": {
    "kind": "ok",
@@ -1990,7 +2004,7 @@
      "qid": "Q63"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s016/kenko/010/020/010/20200822195308.html": {
    "kind": "ok",
@@ -2006,7 +2020,7 @@
      "qid": "Q64"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s015/kenko/010/010/070/20200727135323.html": {
    "kind": "ok",
@@ -2022,7 +2036,7 @@
      "qid": "Q79"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s027/kosodate/030/010/20200813181011.html": {
    "kind": "ok",
@@ -2038,7 +2052,7 @@
      "qid": "Q77"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s014/kenko/010/010/300/20240104164049.html": {
    "kind": "ok",
@@ -2050,7 +2064,7 @@
      "qid": "Q69"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s022/kurashi/010/030/020/20200829205447.html": {
    "kind": "ok",
@@ -2062,7 +2076,7 @@
      "qid": "Q72"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s022/kurashi/010/020/080/20211012203907.html": {
    "kind": "ok",
@@ -2074,7 +2088,7 @@
      "qid": "Q71"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s029/kosodate/040/040/20200826163209.html": {
    "kind": "ok",
@@ -2086,7 +2100,7 @@
      "qid": "Q73"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s015/kenko/010/010/240/R85nintisyocarepathways.pdf": {
    "kind": "ok",
@@ -2098,7 +2112,7 @@
      "qid": "Q74"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/s016/kosodate/050/023/20230329184554.html": {
    "kind": "gone",
@@ -2109,7 +2123,7 @@
      "qid": "Q75"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-06T22:48:53.474Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/15/dust-syuusyuu.html": {
@@ -2122,7 +2136,7 @@
      "qid": "T01"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/site/kosodate/tyuugaku-ichiran.html": {
    "kind": "ok",
@@ -2134,7 +2148,7 @@
      "qid": "T02"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/12/azuma.html": {
    "kind": "ok",
@@ -2146,7 +2160,7 @@
      "qid": "T03"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/26/negisidaisanntyoumetikutikukeikakuhennkou.html": {
    "kind": "ok",
@@ -2158,7 +2172,7 @@
      "qid": "T04"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/6/hinanbasho.html": {
    "kind": "ok",
@@ -2170,7 +2184,7 @@
      "qid": "Q01"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/6/shinsui-kurome-shingashi-arakawa.html": {
    "kind": "ok",
@@ -2186,7 +2200,7 @@
      "qid": "Q12"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/6/chikibousai.html": {
    "kind": "ok",
@@ -2198,7 +2212,7 @@
      "qid": "Q03"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/55/mail-service.html": {
    "kind": "ok",
@@ -2218,7 +2232,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/15/dust-katei.html": {
@@ -2231,7 +2245,7 @@
      "qid": "Q05"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/11/jyuuki-tennyuu.html": {
    "kind": "ok",
@@ -2243,7 +2257,7 @@
      "qid": "Q06"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/26/norikaeannnai.html": {
    "kind": "ok",
@@ -2255,7 +2269,7 @@
      "qid": "Q07"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/site/kosodate/gaikokujinsoudan2021.html": {
    "kind": "ok",
@@ -2267,7 +2281,7 @@
      "qid": "Q08"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/uploaded/attachment/17867.pdf": {
    "kind": "ok",
@@ -2279,7 +2293,7 @@
      "qid": "Q09"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/55/kisya-260727.html": {
    "kind": "ok",
@@ -2291,7 +2305,7 @@
      "qid": "Q10"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/55/asaka-sisyou.html": {
    "kind": "ok",
@@ -2303,7 +2317,7 @@
      "qid": "Q11"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/8/siyakusho.html": {
    "kind": "ok",
@@ -2315,7 +2329,7 @@
      "qid": "Q15"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/24/kyuujitsuyakankyuukyuu2024.html": {
    "kind": "ok",
@@ -2327,7 +2341,7 @@
      "qid": "Q16"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/site/kosodate/itenn.html": {
    "kind": "ok",
@@ -2339,7 +2353,7 @@
      "qid": "Q17"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/14/souenesyouene.html": {
    "kind": "ok",
@@ -2355,7 +2369,7 @@
      "qid": "Q19"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/44/riyouannai.html": {
@@ -2372,7 +2386,7 @@
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/site/kosodate/asakanomori-kaien2021.html": {
    "kind": "ok",
@@ -2384,7 +2398,7 @@
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/52/toshikouenichiran.html": {
    "kind": "ok",
@@ -2396,7 +2410,7 @@
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/life/4/32/": {
    "kind": "ok",
@@ -2408,7 +2422,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.city.asaka.lg.jp/life/4/32/160/": {
@@ -2421,7 +2435,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/2/zissikeikakureiwa8.html": {
    "kind": "ok",
@@ -2433,7 +2447,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/2/shiminkoment-yonshikasouba.html": {
    "kind": "ok",
@@ -2445,7 +2459,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-23T01:17:15.596Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/52/midorinokeikaku.html": {
@@ -2458,7 +2472,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/26/asakadaiekiminamigutidouro-jisshoujikken.html": {
    "kind": "ok",
@@ -2470,7 +2484,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/uploaded/attachment/112300.pdf": {
    "kind": "gone",
@@ -2481,7 +2495,7 @@
      "qid": "Q31"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.asaka.lg.jp/uploaded/attachment/100914.pdf": {
@@ -2493,7 +2507,7 @@
      "qid": "Q32"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-23T01:17:15.596Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/58/koureisyafukushi-service.html": {
@@ -2506,7 +2520,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/55/kisya-261027-1.html": {
    "kind": "ok",
@@ -2518,7 +2532,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/55/kisya-261027-3.html": {
    "kind": "ok",
@@ -2530,7 +2544,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/44/tosyosystem26-10.html": {
    "kind": "ok",
@@ -2542,7 +2556,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-23T01:17:15.596Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/55/kisya-261028.html": {
@@ -2555,7 +2569,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/11/convenience-issue.html": {
    "kind": "ok",
@@ -2567,7 +2581,7 @@
      "qid": "Q34"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/11/mynumber-uketori.html": {
    "kind": "ok",
@@ -2579,7 +2593,7 @@
      "qid": "Q35"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/11/koseki-sibo-kaso.html": {
    "kind": "ok",
@@ -2595,7 +2609,7 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/11/koseki-syussei.html": {
    "kind": "ok",
@@ -2607,7 +2621,7 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/11/goizokusien.html": {
    "kind": "ok",
@@ -2619,7 +2633,7 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/17/asakadaisyuttyouzyo-annai.html": {
    "kind": "ok",
@@ -2631,7 +2645,7 @@
      "qid": "Q38"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/site/musashino-front-asaka/citysales-asakabrand.html": {
    "kind": "ok",
@@ -2647,7 +2661,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/uploaded/attachment/101966.pdf": {
    "kind": "ok",
@@ -2663,7 +2677,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/site/olympic/tokyo2020-kinenhi.html": {
    "kind": "ok",
@@ -2675,7 +2689,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.police.pref.saitama.lg.jp/c0011/kurashi/jouhoukan-newmailtouroku.html": {
    "kind": "ok",
@@ -2687,7 +2701,7 @@
      "qid": "Q43"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/6/keisatukouban.html": {
    "kind": "ok",
@@ -2703,7 +2717,7 @@
      "qid": "Q59"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/59/nenkin-hoken20200423.html": {
    "kind": "ok",
@@ -2719,7 +2733,7 @@
      "qid": "Q37"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/59/kokuho-kanyu.html": {
@@ -2732,7 +2746,7 @@
      "qid": "Q37"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-16T00:34:17.097Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/59/nenkin-kanyuu.html": {
@@ -2745,21 +2759,21 @@
      "qid": "Q37"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-16T00:34:17.097Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/59/": {
    "kind": "ok",
    "status": 200,
-   "hash": "517b27bf062e0368",
+   "hash": "e270e3e0b5e41161",
    "used": [
     {
      "page": "11227",
      "qid": "Q37"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-07T02:11:36.097Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/24/saitamakenaed.html": {
    "kind": "ok",
@@ -2771,7 +2785,7 @@
      "qid": "Q48"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/50/syogai-sigoto.html": {
    "kind": "ok",
@@ -2791,7 +2805,7 @@
      "qid": "Q44"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/13/roudou-sodan.html": {
    "kind": "ok",
@@ -2803,7 +2817,7 @@
      "qid": "Q44"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/24/shudankensin.html": {
    "kind": "ok",
@@ -2819,7 +2833,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/24/kourei-inhuruenza.html": {
@@ -2832,7 +2846,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/24/taijyoteiki.html": {
    "kind": "ok",
@@ -2844,7 +2858,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/24/kourei-haien-teiki.html": {
    "kind": "ok",
@@ -2856,7 +2870,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/24/teikiyobousesyu-iryoukikan.html": {
    "kind": "ok",
@@ -2868,7 +2882,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/14/inutetuzuki.html": {
    "kind": "ok",
@@ -2884,7 +2898,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/14/catinfo.html": {
    "kind": "ok",
@@ -2896,7 +2910,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/14/pet-bousai.html": {
    "kind": "ok",
@@ -2908,7 +2922,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/12/jichiren20182397.html": {
    "kind": "ok",
@@ -2924,20 +2938,20 @@
      "qid": "Q51"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/life/1/15/": {
    "kind": "ok",
    "status": 200,
-   "hash": "4ac2707195c4800d",
+   "hash": "ca1e8e3dfbd4d383",
    "used": [
     {
      "page": "11227",
      "qid": "Q51"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/site/kosodate/r8-hoikusinsei.html": {
    "kind": "ok",
@@ -2949,12 +2963,12 @@
      "qid": "Q54"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/calendar/": {
    "kind": "ok",
    "status": 200,
-   "hash": "b6928102432b27c3",
+   "hash": "e4605645912435ff",
    "used": [
     {
      "page": "11227",
@@ -2965,8 +2979,8 @@
      "qid": "Q21"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/13/nougyoukouryuu.html": {
    "kind": "ok",
@@ -2978,7 +2992,7 @@
      "qid": "Q47"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/34/suido-syuuritouban.html": {
    "kind": "ok",
@@ -2990,21 +3004,21 @@
      "qid": "Q56"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.pref.saitama.lg.jp/b0702/syuuyoujyouhou/asaka.html": {
    "kind": "ok",
    "status": 200,
-   "hash": "b908b70e098e2cab",
+   "hash": "7f741581ced3ee59",
    "used": [
     {
      "page": "11227",
      "qid": "Q58"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-07T02:11:36.097Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/61/yonkenn.html": {
    "kind": "ok",
@@ -3020,7 +3034,7 @@
      "qid": "Q60"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/61/issaihann.html": {
    "kind": "ok",
@@ -3032,7 +3046,7 @@
      "qid": "Q60"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/61/10kagetsujikenshin.html": {
    "kind": "ok",
@@ -3044,7 +3058,7 @@
      "qid": "Q60"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/site/kosodate/hoiku-ninzu.html": {
    "kind": "ok",
@@ -3056,7 +3070,7 @@
      "qid": "Q61"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-06T06:06:28.599Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/28/dourokinnkyuu.html": {
@@ -3069,7 +3083,7 @@
      "qid": "Q55"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/14/hatinigocyuuikudasai.html": {
    "kind": "ok",
@@ -3085,7 +3099,7 @@
      "qid": "Q57"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/14/karasunohigai.html": {
    "kind": "ok",
@@ -3097,7 +3111,7 @@
      "qid": "Q57"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/14/araiguma.html": {
    "kind": "ok",
@@ -3109,7 +3123,7 @@
      "qid": "Q57"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/50/kinkyutuho.html": {
    "kind": "ok",
@@ -3121,7 +3135,7 @@
      "qid": "Q66"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/site/kosodate/tokubetusien-shoureihi2021.html": {
    "kind": "ok",
@@ -3137,7 +3151,7 @@
      "qid": "Q67"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/site/kosodate/shuugakuennjyoseido2021.html": {
    "kind": "ok",
@@ -3153,7 +3167,7 @@
      "qid": "Q77"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/57/tiikihoukatusiennsennta-.html": {
    "kind": "ok",
@@ -3165,7 +3179,7 @@
      "qid": "Q18"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/27/taishinshindan-taishinkaisyuutou.html": {
    "kind": "ok",
@@ -3177,7 +3191,7 @@
      "qid": "Q72"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/60/kaigonintei.html": {
    "kind": "ok",
@@ -3189,7 +3203,7 @@
      "qid": "Q63"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-16T00:34:17.097Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/57/seinenkouken-riyousien.html": {
@@ -3202,7 +3216,7 @@
      "qid": "Q69"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/27/akiyabanku.html": {
    "kind": "ok",
@@ -3214,7 +3228,7 @@
      "qid": "Q71"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/site/kosodate/siencenter.html": {
    "kind": "ok",
@@ -3226,7 +3240,7 @@
      "qid": "Q73"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/57/nintisyousisaku.html": {
@@ -3239,7 +3253,7 @@
      "qid": "Q74"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/site/kosodate/shortstay2021.html": {
    "kind": "ok",
@@ -3251,7 +3265,7 @@
      "qid": "Q75"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/58/koureijutaku.html": {
    "kind": "ok",
@@ -3263,7 +3277,7 @@
      "qid": "Q79"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-16T00:34:17.097Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/15/dust-houmon.html": {
@@ -3276,7 +3290,7 @@
      "qid": "Q14"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/57/ikairennkei.html": {
    "kind": "gone",
@@ -3287,7 +3301,7 @@
      "qid": "Q64"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-06T22:48:53.474Z"
   },
   "https://www.city.asaka.lg.jp/soshiki/26/demandokoutsu-unkou.html": {
@@ -3300,7 +3314,7 @@
      "qid": "Q40"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/fukushikaigo/koreisha_kaigo/313.html": {
@@ -3317,7 +3331,7 @@
      "qid": "Q68"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/soumu/shobo_bosai/453.html": {
    "kind": "ok",
@@ -3341,7 +3355,7 @@
      "qid": "Q12"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/soumu/seisaku_keikaku/231.html": {
    "kind": "ok",
@@ -3353,7 +3367,7 @@
      "qid": "Q03"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.niigata.lg.jp/sec/kasenkanri/1356922670428.html": {
    "kind": "ok",
@@ -3365,7 +3379,7 @@
      "qid": "Q12"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/fukushikaigo/chiikihokatsu_shiencenter/393.html": {
    "kind": "ok",
@@ -3377,7 +3391,7 @@
      "qid": "Q18"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/material/files/group/3/aga_bousaikeikaku01.pdf": {
    "kind": "ok",
@@ -3389,7 +3403,7 @@
      "qid": "Q32"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/fukushikaigo/koreisha_kaigo/index.html": {
    "kind": "ok",
@@ -3401,7 +3415,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/fukushikaigo/koreisha_kaigo/307.html": {
    "kind": "ok",
@@ -3413,7 +3427,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/fukushikaigo/koreisha_kaigo/311.html": {
    "kind": "ok",
@@ -3425,7 +3439,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/fukushikaigo/koreisha_kaigo/2285.html": {
    "kind": "ok",
@@ -3437,7 +3451,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/machizukuri_kanko/terebi/997.html": {
    "kind": "ok",
@@ -3449,7 +3463,7 @@
      "qid": "Q04"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.niigata.lg.jp/site/kenkei/niigata-police.html": {
    "kind": "ok",
@@ -3461,7 +3475,7 @@
      "qid": "Q43"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/kurashi_tetsuzuki/anzen_anshin/shobo_bosai/index.html": {
    "kind": "ok",
@@ -3473,7 +3487,7 @@
      "qid": "Q48"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/kenko_iryo_fukushi/koreisha_kaigo/kaigo/572.html": {
    "kind": "ok",
@@ -3485,7 +3499,7 @@
      "qid": "Q63"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/chomin_seikatsu/gomi_seikatsukankyo/212.html": {
    "kind": "ok",
@@ -3497,7 +3511,7 @@
      "qid": "Q05"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/lifeseane/hikkoshi_sumai/782.html": {
    "kind": "ok",
@@ -3509,7 +3523,7 @@
      "qid": "Q06"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/machizukuri_kanko/kokyokotsu/218.html": {
    "kind": "ok",
@@ -3537,7 +3551,7 @@
      "qid": "Q40"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/translate.html": {
    "kind": "ok",
@@ -3549,7 +3563,7 @@
      "qid": "Q08"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.niigata.lg.jp/uploaded/attachment/92437.pdf": {
    "kind": "ok",
@@ -3561,7 +3575,7 @@
      "qid": "Q09"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/machizukuri_kanko/kanko_event/3207.html": {
    "kind": "ok",
@@ -3573,7 +3587,7 @@
      "qid": "Q10"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/machizukuri_kanko/kanko_event/3080.html": {
    "kind": "ok",
@@ -3585,7 +3599,7 @@
      "qid": "Q10"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/soumu/agamachinitsuite/273.html": {
    "kind": "ok",
@@ -3597,7 +3611,7 @@
      "qid": "Q11"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/soumu/seisaku_keikaku/3159.html": {
    "kind": "ok",
@@ -3613,7 +3627,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/sangyo_business/nyusatsu_keiyaku/491.html": {
    "kind": "ok",
@@ -3625,7 +3639,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "http://www.town.aga.niigata.jp/": {
    "kind": "ok",
@@ -3638,7 +3652,7 @@
      "qid": "Q15"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/kodomo_kenkosuishin/index.html": {
@@ -3655,7 +3669,7 @@
      "qid": "Q17"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/kodomo_kenkosuishin/akachan_umaretara/343.html": {
    "kind": "ok",
@@ -3667,7 +3681,7 @@
      "qid": "Q17"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/kodomo_kenkosuishin/akachan_umaretara/341.html": {
    "kind": "ok",
@@ -3679,7 +3693,7 @@
      "qid": "Q17"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/kosodate_kyoiku/hitorioya_katei/607.html": {
    "kind": "ok",
@@ -3691,7 +3705,7 @@
      "qid": "Q17"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.niigata.lg.jp/site/kenkei/station-tsugawa-index.html": {
    "kind": "ok",
@@ -3707,7 +3721,7 @@
      "qid": "Q59"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/zyougesuidou/suidougesuidou/2862.html": {
    "kind": "ok",
@@ -3719,7 +3733,7 @@
      "qid": "Q56"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/kodomo_kenkosuishin/akachan_umaretara/347.html": {
    "kind": "ok",
@@ -3731,7 +3745,7 @@
      "qid": "Q60"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/kodomo_kenkosuishin/iryo/2520.html": {
    "kind": "ok",
@@ -3747,7 +3761,7 @@
      "qid": "Q16"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.niigata.lg.jp/sec/chiikiiryo/1196180205728.html": {
    "kind": "ok",
@@ -3759,7 +3773,7 @@
      "qid": "Q16"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.niigata.lg.jp/sec/chiikiiryo/1356882439151.html": {
    "kind": "ok",
@@ -3771,7 +3785,7 @@
      "qid": "Q16"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/kodomo_kenkosuishin/iryo/396.html": {
    "kind": "ok",
@@ -3787,7 +3801,7 @@
      "qid": "Q64"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/section/reiki_int/reiki_honbun/r174RG00000560.html": {
    "kind": "ok",
@@ -3799,7 +3813,7 @@
      "qid": "Q64"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.kaigokensaku.mhlw.go.jp/15/index.php?action_kouhyou_detail_004_kihon=true&JigyosyoCd=1565490008-00&ServiceCd=130": {
    "kind": "maint",
@@ -3810,9 +3824,9 @@
      "qid": "Q64"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-12-14T09:17:19.298Z",
-   "streak": 1
+   "streak": 2
   },
   "http://www.town.aga.niigata.jp/kurashi_tetsuzuki/kokyokotsu/641.html": {
    "kind": "ok",
@@ -3825,7 +3839,7 @@
      "qid": "Q65"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/kenko_iryo_fukushi/koreisha_kaigo/koreisha/543.html": {
    "kind": "ok",
@@ -3837,7 +3851,7 @@
      "qid": "Q66"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/seisakusuishin/3297.html": {
    "kind": "gone",
@@ -3852,7 +3866,7 @@
      "qid": "Q21"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-10T07:01:39.594Z"
   },
   "https://www.town.aga.niigata.jp/material/files/group/3/3rd_agatownmasterplan.pdf": {
@@ -3881,7 +3895,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/chomin_seikatsu/koseki_juminhyo_inkantoroku/225.html": {
    "kind": "ok",
@@ -3893,7 +3907,7 @@
      "qid": "Q34"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/chomin_seikatsu/koseki_juminhyo_inkantoroku/227.html": {
    "kind": "ok",
@@ -3905,7 +3919,7 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-16T00:34:17.097Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/kodomo_kenkosuishin/nenkin/252.html": {
@@ -3918,7 +3932,7 @@
      "qid": "Q37"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/index.html": {
    "kind": "ok",
@@ -3930,7 +3944,7 @@
      "qid": "Q38"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/shakai_kyoiku/rekishi_bunkazai/440.html": {
@@ -3947,7 +3961,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/shakai_kyoiku/rekishi_bunkazai/417.html": {
    "kind": "ok",
@@ -3959,7 +3973,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/shakai_kyoiku/rekishi_bunkazai/388.html": {
    "kind": "ok",
@@ -3971,7 +3985,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/shakai_kyoiku/rekishi_bunkazai/381.html": {
    "kind": "ok",
@@ -3983,7 +3997,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/shakai_kyoiku/rekishi_bunkazai/373.html": {
    "kind": "ok",
@@ -3995,7 +4009,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/machizukuri_kanko/bussan/370.html": {
    "kind": "ok",
@@ -4007,7 +4021,7 @@
      "qid": "Q47"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/chomin_seikatsu/gomi_seikatsukankyo/214.html": {
    "kind": "ok",
@@ -4019,7 +4033,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/kodomo_kenkosuishin/kosodate_shien/333.html": {
    "kind": "ok",
@@ -4035,7 +4049,7 @@
      "qid": "Q73"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/machizukuri_kanko/hojo_shienseido/211.html": {
    "kind": "ok",
@@ -4055,7 +4069,7 @@
      "qid": "Q19"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/machizukuri_kanko/kekkon_rikon/1268.html": {
    "kind": "ok",
@@ -4067,7 +4081,7 @@
      "qid": "Q19"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/kurasu/news/2955.html": {
    "kind": "ok",
@@ -4079,7 +4093,7 @@
      "qid": "Q19"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/material/files/group/3/aga_bousaikeikaku04.pdf": {
    "kind": "ok",
@@ -4091,7 +4105,7 @@
      "qid": "Q01"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/section/reiki_int/reiki_honbun/r174RG00000663.html": {
    "kind": "ok",
@@ -4103,7 +4117,7 @@
      "qid": "Q69"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/kurashi_tetsuzuki/jutaku_doro/643.html": {
    "kind": "ok",
@@ -4115,7 +4129,7 @@
      "qid": "Q72"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/kenko_iryo_fukushi/koreisha_kaigo/koreisha/2280.html": {
    "kind": "ok",
@@ -4127,7 +4141,7 @@
      "qid": "Q74"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://jsite.mhlw.go.jp/niigata-hellowork/newpage_00604.html": {
    "kind": "ok",
@@ -4139,7 +4153,7 @@
      "qid": "Q44"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/kodomo_kenkosuishin/hoikuen_hairu/337.html": {
    "kind": "ok",
@@ -4151,7 +4165,7 @@
      "qid": "Q54"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/kensetsu/index.html": {
    "kind": "ok",
@@ -4163,7 +4177,7 @@
      "qid": "Q55"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/chomin_seikatsu/gomi_seikatsukankyo/213.html": {
    "kind": "ok",
@@ -4175,7 +4189,7 @@
      "qid": "Q57"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.niigata.lg.jp/sec/seikatueisei/1211907692495.html": {
    "kind": "ok",
@@ -4187,7 +4201,7 @@
      "qid": "Q58"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/gakko_kyoiku/kyoiku/332.html": {
    "kind": "ok",
@@ -4203,7 +4217,7 @@
      "qid": "Q77"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/kurasu/house/513.html": {
    "kind": "ok",
@@ -4215,7 +4229,7 @@
      "qid": "Q71"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/kosodate_kyoiku/ninshinshitara/1731.html": {
    "kind": "ok",
@@ -4227,7 +4241,7 @@
      "qid": "Q75"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/fukushikaigo/koreisha_kaigo/2286.html": {
    "kind": "ok",
@@ -4239,7 +4253,7 @@
      "qid": "Q78"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/lifeseane/korei_kaigo/kaigo/738.html": {
    "kind": "ok",
@@ -4251,7 +4265,7 @@
      "qid": "Q79"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/section/reiki_int/reiki_honbun/r174RG00000040.html": {
    "kind": "ok",
@@ -4263,7 +4277,7 @@
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/kenko_iryo_fukushi/koreisha_kaigo/koreisha/545.html": {
    "kind": "ok",
@@ -4275,7 +4289,7 @@
      "qid": "Q40"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/kodomo_kenkosuishin/kenkozukuri/402.html": {
    "kind": "ok",
@@ -4291,7 +4305,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/agamachi_soshiki/kodomo_kenkosuishin/kenkozukuri/404.html": {
    "kind": "ok",
@@ -4303,7 +4317,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/section/reiki_int/reiki_honbun/r174RG00001009.html": {
    "kind": "ok",
@@ -4315,7 +4329,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/site/bousai/2343.html": {
    "kind": "ok",
@@ -4327,7 +4341,7 @@
      "qid": "Q01"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.gifu.jp/bousai/guide/": {
    "kind": "ok",
@@ -4339,7 +4353,7 @@
      "qid": "Q02"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/site/bousai/": {
    "kind": "ok",
@@ -4351,7 +4365,7 @@
      "qid": "Q03"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/15/1744.html": {
@@ -4364,7 +4378,7 @@
      "qid": "Q05"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/23/2408.html": {
    "kind": "ok",
@@ -4376,7 +4390,7 @@
      "qid": "Q06"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/2/1109.html": {
    "kind": "ok",
@@ -4388,7 +4402,7 @@
      "qid": "Q07"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/12/16223.html": {
    "kind": "gone",
@@ -4411,7 +4425,7 @@
      "qid": "Q10"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-23T01:17:15.596Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/12/1587.html": {
@@ -4424,20 +4438,19 @@
      "qid": "Q10"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/uploaded/attachment/15172.pdf": {
-   "kind": "error",
-   "status": "timeout",
+   "kind": "ok",
+   "status": 200,
+   "hash": "4669fd4c70af8bfe",
    "used": [
     {
      "page": "21211",
      "qid": "Q11"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "since": "2026-12-14T09:17:19.298Z",
-   "streak": 1
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.cbr.mlit.go.jp/kisojyo/shinsuisoutei/index.html": {
    "kind": "ok",
@@ -4449,7 +4462,7 @@
      "qid": "Q12"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/12/1631.html": {
    "kind": "ok",
@@ -4465,7 +4478,7 @@
      "qid": "Q15"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/1/2131.html": {
    "kind": "ok",
@@ -4477,7 +4490,7 @@
      "qid": "Q15"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/7/11916.html": {
    "kind": "ok",
@@ -4489,7 +4502,7 @@
      "qid": "Q17"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/site/bousai/2340.html": {
    "kind": "ok",
@@ -4501,7 +4514,7 @@
      "qid": "Q04"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/site/70th-anniversary/": {
    "kind": "refused",
@@ -4512,7 +4525,7 @@
      "qid": "Q09"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-03T07:18:27.995Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/37/20430.html": {
@@ -4525,7 +4538,7 @@
      "qid": "Q08"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.gifu.jp/bousai/guide/port/index.htm": {
    "kind": "ok",
@@ -4537,7 +4550,7 @@
      "qid": "Q52"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/37/10413.html": {
    "kind": "ok",
@@ -4553,7 +4566,7 @@
      "qid": "Q53"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/35/2753.html": {
    "kind": "ok",
@@ -4569,20 +4582,20 @@
      "qid": "Q53"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/37/": {
    "kind": "ok",
    "status": 200,
-   "hash": "6d1c8a6344500a32",
+   "hash": "929497ae7bb4eaf7",
    "used": [
     {
      "page": "21211",
      "qid": "Q53"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/8/13155.html": {
    "kind": "ok",
@@ -4598,7 +4611,7 @@
      "qid": "Q61"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/17/1993.html": {
    "kind": "ok",
@@ -4610,7 +4623,7 @@
      "qid": "Q56"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/13/1685.html": {
    "kind": "ok",
@@ -4626,7 +4639,7 @@
      "qid": "Q57"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/15/1772.html": {
    "kind": "ok",
@@ -4638,7 +4651,7 @@
      "qid": "Q57"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/15/1785.html": {
    "kind": "ok",
@@ -4654,7 +4667,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.gifu.lg.jp/site/police/3561.html": {
    "kind": "ok",
@@ -4666,7 +4679,7 @@
      "qid": "Q59"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/7/21164.html": {
    "kind": "ok",
@@ -4678,7 +4691,7 @@
      "qid": "Q60"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/16/2093.html": {
    "kind": "ok",
@@ -4690,7 +4703,7 @@
      "qid": "Q55"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/10/6912.html": {
    "kind": "ok",
@@ -4702,7 +4715,7 @@
      "qid": "Q66"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/3/1153.html": {
    "kind": "ok",
@@ -4722,7 +4735,7 @@
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/12/7100.html": {
    "kind": "ok",
@@ -4734,7 +4747,7 @@
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.gifu.lg.jp/page/17850.html": {
    "kind": "ok",
@@ -4746,7 +4759,7 @@
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/4/1164.html": {
@@ -4759,20 +4772,20 @@
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/6/21889.html": {
    "kind": "ok",
    "status": 200,
-   "hash": "7e4499c1c46f8eb4",
+   "hash": "b91340fd05d05d97",
    "used": [
     {
      "page": "21211",
      "qid": "Q16"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-11-23T01:17:15.596Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/10/6947.html": {
    "kind": "ok",
@@ -4788,7 +4801,7 @@
      "qid": "Q74"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/10/1496.html": {
    "kind": "ok",
@@ -4800,7 +4813,7 @@
      "qid": "Q41"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.gifu.lg.jp/site/police/2658.html": {
    "kind": "ok",
@@ -4812,7 +4825,7 @@
      "qid": "Q43"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/18/1857.html": {
    "kind": "gone",
@@ -4823,7 +4836,7 @@
      "qid": "Q72"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-12-07T02:11:36.097Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/15/22793.html": {
@@ -4840,7 +4853,7 @@
      "qid": "Q19"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/15/25335.html": {
    "kind": "gone",
@@ -4855,7 +4868,7 @@
      "qid": "Q21"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/6/19525.html": {
@@ -4867,13 +4880,13 @@
      "qid": "Q21"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-12-07T02:11:36.097Z"
   },
   "https://www.city.minokamo.lg.jp/calendar/": {
    "kind": "ok",
    "status": 200,
-   "hash": "a7dac5d35dc457c3",
+   "hash": "68ebea5e0165f83b",
    "used": [
     {
      "page": "21211",
@@ -4884,8 +4897,8 @@
      "qid": "Q21"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/life/5/21/142/": {
    "kind": "ok",
@@ -4897,7 +4910,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/26/15497.html": {
    "kind": "ok",
@@ -4909,7 +4922,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/24/20159.html": {
    "kind": "ok",
@@ -4921,12 +4934,12 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/23/2360.html": {
    "kind": "ok",
    "status": 200,
-   "hash": "0de5488bba3d2bd9",
+   "hash": "067ee701cfa69626",
    "used": [
     {
      "page": "21211",
@@ -4937,12 +4950,13 @@
      "qid": "Q38"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/23/2383.html": {
    "kind": "ok",
    "status": 200,
-   "hash": "b873d11b17cedc31",
+   "hash": "e9eb515b8c966b63",
    "used": [
     {
      "page": "21211",
@@ -4953,7 +4967,8 @@
      "qid": "Q38"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/11/1524.html": {
    "kind": "ok",
@@ -4969,7 +4984,7 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/23/2449.html": {
    "kind": "ok",
@@ -4981,7 +4996,7 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/9/1431.html": {
    "kind": "ok",
@@ -4993,7 +5008,7 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.gifu.lg.jp/site/police/243647.html": {
    "kind": "ok",
@@ -5005,7 +5020,7 @@
      "qid": "Q42"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/12/1574.html": {
    "kind": "ok",
@@ -5017,7 +5032,7 @@
      "qid": "Q44"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/6/15200.html": {
    "kind": "ok",
@@ -5029,7 +5044,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/12/1590.html": {
    "kind": "ok",
@@ -5041,7 +5056,7 @@
      "qid": "Q47"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/15/1708.html": {
    "kind": "ok",
@@ -5057,7 +5072,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/15/24799.html": {
    "kind": "ok",
@@ -5069,7 +5084,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/15/1711.html": {
    "kind": "ok",
@@ -5081,7 +5096,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/15/12746.html": {
    "kind": "ok",
@@ -5093,7 +5108,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/11/1502.html": {
    "kind": "ok",
@@ -5105,7 +5120,7 @@
      "qid": "Q51"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/10/1482.html": {
    "kind": "ok",
@@ -5117,7 +5132,7 @@
      "qid": "Q63"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/35/24409.html": {
    "kind": "gone",
@@ -5128,7 +5143,7 @@
      "qid": "Q67"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-06T22:48:53.474Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/2/1040.html": {
@@ -5141,7 +5156,7 @@
      "qid": "Q71"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/uploaded/attachment/21302.pdf": {
    "kind": "ok",
@@ -5153,7 +5168,7 @@
      "qid": "Q32"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/11/1566.html": {
    "kind": "ok",
@@ -5165,7 +5180,7 @@
      "qid": "Q69"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/7/1388.html": {
    "kind": "ok",
@@ -5177,7 +5192,7 @@
      "qid": "Q73"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/7/1382.html": {
@@ -5194,7 +5209,7 @@
      "qid": "Q75"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/7/1380.html": {
@@ -5207,7 +5222,7 @@
      "qid": "Q75"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/6/22522.html": {
    "kind": "ok",
@@ -5219,7 +5234,7 @@
      "qid": "Q75"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/36/2693.html": {
    "kind": "ok",
@@ -5231,7 +5246,7 @@
      "qid": "Q77"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/10/1492.html": {
    "kind": "ok",
@@ -5243,7 +5258,7 @@
      "qid": "Q79"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/uploaded/attachment/22420.pdf": {
    "kind": "ok",
@@ -5255,20 +5270,20 @@
      "qid": "Q30"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/22/": {
    "kind": "ok",
    "status": 200,
-   "hash": "11ad7554aefcd8fc",
+   "hash": "c678642967d83053",
    "used": [
     {
      "page": "21211",
      "qid": "Q48"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/9/1423.html": {
    "kind": "ok",
@@ -5280,7 +5295,7 @@
      "qid": "Q37"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/23/20867.html": {
    "kind": "gone",
@@ -5295,7 +5310,7 @@
      "qid": "Q38"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-06T22:48:53.474Z"
   },
   "https://www.city.minokamo.lg.jp/soshiki/23/21208.html": {
@@ -5308,7 +5323,7 @@
      "qid": "Q38"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/life/4/18/119/": {
    "kind": "ok",
@@ -5328,7 +5343,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.city.minokamo.lg.jp/life/4/17/109/": {
@@ -5345,7 +5360,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000300870.html": {
    "kind": "ok",
@@ -5361,7 +5376,7 @@
      "qid": "Q12"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000011795.html": {
    "kind": "ok",
@@ -5373,7 +5388,7 @@
      "qid": "Q03"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000138830.html": {
    "kind": "ok",
@@ -5385,7 +5400,7 @@
      "qid": "Q04"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000679352.html": {
    "kind": "ok",
@@ -5397,7 +5412,7 @@
      "qid": "Q08"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/cmsfiles/contents/0000656/656850/R6_report.pdf": {
    "kind": "ok",
@@ -5409,7 +5424,7 @@
      "qid": "Q30"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/kikikanrishitsu/page/0000071050.html": {
    "kind": "ok",
@@ -5421,7 +5436,7 @@
      "qid": "Q32"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.police.pref.osaka.lg.jp/ochikakunokeisatsusho/keisatsushobetsujoho/53/1/14998.html": {
    "kind": "ok",
@@ -5433,7 +5448,7 @@
      "qid": "Q43"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000584235.html": {
    "kind": "ok",
@@ -5445,7 +5460,7 @@
      "qid": "Q48"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/category/3364-20-0-0-0-0-0-0-0-0.html": {
    "kind": "ok",
@@ -5457,7 +5472,7 @@
      "qid": "Q52"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/kankyo/page/0000009337.html": {
    "kind": "ok",
@@ -5469,7 +5484,7 @@
      "qid": "Q05"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/shimin/page/0000369822.html": {
    "kind": "ok",
@@ -5481,7 +5496,7 @@
      "qid": "Q06"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000000072.html": {
    "kind": "ok",
@@ -5493,7 +5508,7 @@
      "qid": "Q09"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/shimin/page/0000539442.html": {
    "kind": "ok",
@@ -5505,7 +5520,7 @@
      "qid": "Q10"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000000076.html": {
    "kind": "ok",
@@ -5517,7 +5532,7 @@
      "qid": "Q11"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000689958.html": {
    "kind": "ok",
@@ -5533,13 +5548,13 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000613930.html": {
    "kind": "ok",
    "status": 200,
-   "hash": "e94dfce6ecfece54",
+   "hash": "c6ee5a0bc988f2e2",
    "used": [
     {
      "page": "27116",
@@ -5554,19 +5569,21 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/category/3366-3-15-0-0-0-0-0-0-0.html": {
    "kind": "ok",
    "status": 200,
-   "hash": "d8fa09c28c377842",
+   "hash": "f245d2e535d523ec",
    "used": [
     {
      "page": "27116",
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/soshiki_list.html": {
    "kind": "ok",
@@ -5578,7 +5595,7 @@
      "qid": "Q15"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000292843.html": {
    "kind": "ok",
@@ -5590,7 +5607,7 @@
      "qid": "Q17"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/fukushi/cmsfiles/contents/0000370/370522/itiran.pdf": {
    "kind": "ok",
@@ -5602,7 +5619,7 @@
      "qid": "Q18"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000664735.html": {
    "kind": "gone",
@@ -5617,7 +5634,7 @@
      "qid": "Q21"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-12-07T02:11:36.097Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000686573.html": {
@@ -5629,46 +5646,47 @@
      "qid": "Q21"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-16T00:34:17.097Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000625128.html": {
    "kind": "ok",
    "status": 200,
-   "hash": "772c2a61643fc5c8",
+   "hash": "9acb624cb6bd4987",
    "used": [
     {
      "page": "27116",
      "qid": "Q21"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/category/3351-1-0-0-0-0-0-0-0-0.html": {
    "kind": "ok",
    "status": 200,
-   "hash": "c8203b78fea04f2f",
+   "hash": "5d2a6edb262acf33",
    "used": [
     {
      "page": "27116",
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-11-30T02:21:51.430Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/": {
    "kind": "ok",
    "status": 200,
-   "hash": "c5d81fd7f607a04b",
+   "hash": "483fe513483e8844",
    "used": [
     {
      "page": "27116",
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/kankyo/page/0000370525.html": {
    "kind": "ok",
@@ -5680,7 +5698,7 @@
      "qid": "Q14"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/shimin/page/0000284183.html": {
    "kind": "ok",
@@ -5692,7 +5710,7 @@
      "qid": "Q34"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/shimin/page/0000427486.html": {
    "kind": "ok",
@@ -5704,7 +5722,7 @@
      "qid": "Q35"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000690040.html": {
@@ -5716,7 +5734,7 @@
      "qid": "Q37"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-12-07T02:11:36.097Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000063771.html": {
@@ -5729,7 +5747,7 @@
      "qid": "Q38"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.police.pref.osaka.lg.jp/sogo/keisatsusho/shinai/6397.html": {
    "kind": "ok",
@@ -5741,7 +5759,7 @@
      "qid": "Q42"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000494116.html": {
    "kind": "ok",
@@ -5757,7 +5775,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000495532.html": {
    "kind": "ok",
@@ -5769,7 +5787,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/kenko/page/0000623095.html": {
    "kind": "ok",
@@ -5781,7 +5799,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/kenko/page/0000623098.html": {
    "kind": "ok",
@@ -5793,7 +5811,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000574527.html": {
    "kind": "ok",
@@ -5809,7 +5827,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/kenko/page/0000371503.html": {
    "kind": "ok",
@@ -5821,7 +5839,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.osaka.lg.jp/kenko/page/0000224249.html": {
@@ -5834,7 +5852,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/suido/page/0000038216.html": {
    "kind": "ok",
@@ -5846,7 +5864,7 @@
      "qid": "Q56"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.police.pref.osaka.lg.jp/ochikakunokeisatsusho/index.html": {
    "kind": "ok",
@@ -5858,7 +5876,7 @@
      "qid": "Q59"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000672214.html": {
    "kind": "ok",
@@ -5870,7 +5888,7 @@
      "qid": "Q60"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000311689.html": {
    "kind": "ok",
@@ -5886,7 +5904,7 @@
      "qid": "Q54"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.city.osaka.lg.jp/fukushi/page/0000384395.html": {
@@ -5899,7 +5917,7 @@
      "qid": "Q63"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/kyoiku/page/0000495254.html": {
    "kind": "ok",
@@ -5915,19 +5933,20 @@
      "qid": "Q77"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/fukushi/category/3020-6-5-1-0-0-0-0-0-0.html": {
    "kind": "ok",
    "status": 200,
-   "hash": "3ba08b9f8f50be54",
+   "hash": "9214e5afce88c6ff",
    "used": [
     {
      "page": "27116",
      "qid": "Q69"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/kodomo/page/0000370578.html": {
    "kind": "ok",
@@ -5939,7 +5958,7 @@
      "qid": "Q75"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/toshiseibi/page/0000255852.html": {
    "kind": "ok",
@@ -5951,7 +5970,7 @@
      "qid": "Q72"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/toshikotsu/page/0000433321.html": {
    "kind": "ok",
@@ -5963,20 +5982,20 @@
      "qid": "Q07"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.oml.city.osaka.lg.jp/page/138.html": {
    "kind": "ok",
    "status": 200,
-   "hash": "fb1c82228b7f2902",
+   "hash": "223c99435bde33f2",
    "used": [
     {
      "page": "27116",
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-11-30T02:21:51.430Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000538857.html": {
    "kind": "ok",
@@ -5992,7 +6011,7 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/category/3366-7-1-0-0-0-0-0-0-0.html": {
    "kind": "ok",
@@ -6004,7 +6023,7 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000586978.html": {
    "kind": "ok",
@@ -6016,7 +6035,7 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.police.pref.osaka.lg.jp/sogo/keisatsusho/6386.html": {
    "kind": "ok",
@@ -6028,7 +6047,7 @@
      "qid": "Q58"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/fukushi/page/0000113595.html": {
    "kind": "ok",
@@ -6040,7 +6059,7 @@
      "qid": "Q74"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/shimin/page/0000370516.html": {
    "kind": "ok",
@@ -6052,7 +6071,7 @@
      "qid": "Q76"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/kenko/page/0000371500.html": {
    "kind": "ok",
@@ -6064,7 +6083,7 @@
      "qid": "Q57"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/ikuno/page/0000000016.html": {
    "kind": "ok",
@@ -6096,7 +6115,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/fukushi/page/0000370650.html": {
    "kind": "ok",
@@ -6108,7 +6127,7 @@
      "qid": "Q79"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/toshikeikaku/page/0000406805.html": {
    "kind": "ok",
@@ -6120,7 +6139,7 @@
      "qid": "Q71"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/kodomo/page/0000002462.html": {
    "kind": "ok",
@@ -6132,7 +6151,7 @@
      "qid": "Q73"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.nara.lg.jp/n118/58597.html": {
    "kind": "ok",
@@ -6144,7 +6163,7 @@
      "qid": "Q22"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.nara.lg.jp/documents/7455/20261009131856.pdf": {
    "kind": "ok",
@@ -6156,7 +6175,7 @@
      "qid": "Q22"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.nara.lg.jp/documents/7455/20260915093811.pdf": {
    "kind": "ok",
@@ -6168,7 +6187,7 @@
      "qid": "Q22"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.nara.lg.jp/documents/7455/20260907155651.pdf": {
    "kind": "ok",
@@ -6180,7 +6199,7 @@
      "qid": "Q22"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.nara.lg.jp/documents/7455/20260907155515.pdf": {
    "kind": "ok",
@@ -6192,7 +6211,7 @@
      "qid": "Q22"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.nara.lg.jp/documents/7455/20260601102239.pdf": {
    "kind": "ok",
@@ -6204,7 +6223,7 @@
      "qid": "Q22"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/emergency/taisaku/pdf/evacuation_ichiran.pdf": {
    "kind": "ok",
@@ -6216,7 +6235,7 @@
      "qid": "Q01"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/support/kourei/": {
    "kind": "ok",
@@ -6232,7 +6251,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/transport/taxi/index.html": {
    "kind": "ok",
@@ -6252,7 +6271,7 @@
      "qid": "Q40"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/guidance/kaigo/pdf/kaigo01.pdf": {
    "kind": "ok",
@@ -6264,7 +6283,7 @@
      "qid": "Q63"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/administration/gyousei/pdf/plan/fukushi05.pdf": {
    "kind": "ok",
@@ -6276,7 +6295,7 @@
      "qid": "Q69"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/support/kourei/index.html": {
    "kind": "ok",
@@ -6300,7 +6319,7 @@
      "qid": "Q51"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/environment/gomi/": {
    "kind": "ok",
@@ -6312,7 +6331,7 @@
      "qid": "Q05"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/guidance/zyumintouroku/": {
    "kind": "ok",
@@ -6336,7 +6355,7 @@
      "qid": "Q38"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/": {
    "kind": "ok",
@@ -6356,7 +6375,7 @@
      "card": "c0035"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/about/history/": {
    "kind": "ok",
@@ -6368,7 +6387,7 @@
      "qid": "Q09"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/traveling_guide/calendar/": {
    "kind": "ok",
@@ -6412,7 +6431,7 @@
      "qid": "Q21"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/traveling_guide/bonodori/": {
    "kind": "ok",
@@ -6424,7 +6443,7 @@
      "qid": "Q10"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/about/village/": {
    "kind": "ok",
@@ -6436,7 +6455,7 @@
      "qid": "Q11"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/news/index.php?c=topics_view&pk=1794182019": {
    "kind": "ok",
@@ -6452,7 +6471,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.vill.totsukawa.lg.jp/news/index.php?c=topics_view&pk=1775454161": {
@@ -6473,7 +6492,7 @@
      "qid": "Q19"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/news/index.php?c=topics_view&pk=1773364508": {
    "kind": "ok",
@@ -6485,7 +6504,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/emergency/renrakusaki/": {
    "kind": "ok",
@@ -6505,7 +6524,7 @@
      "qid": "Q59"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/emergency/kyuukyuu/": {
    "kind": "ok",
@@ -6517,7 +6536,7 @@
      "qid": "Q16"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/iju/kosodate/": {
    "kind": "ok",
@@ -6533,7 +6552,7 @@
      "qid": "Q19"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/public/mura/index.html": {
    "kind": "ok",
@@ -6553,7 +6572,7 @@
      "qid": "Q20"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/about/policy/": {
    "kind": "ok",
@@ -6585,7 +6604,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/guidance/koseki/index.html": {
    "kind": "ok",
@@ -6597,7 +6616,7 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/guidance/hoken/": {
    "kind": "ok",
@@ -6609,7 +6628,7 @@
      "qid": "Q37"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/about/shintotsukawa/": {
    "kind": "ok",
@@ -6625,7 +6644,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/traveling_guide/spot/": {
    "kind": "ok",
@@ -6649,7 +6668,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/traveling_guide/taberu/": {
    "kind": "ok",
@@ -6661,7 +6680,7 @@
      "qid": "Q47"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/environment/doubutsu/index.html": {
    "kind": "ok",
@@ -6673,7 +6692,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/guidance/school/index.html": {
    "kind": "ok",
@@ -6685,7 +6704,7 @@
      "qid": "Q54"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/environment/suidou/": {
    "kind": "ok",
@@ -6697,7 +6716,7 @@
      "qid": "Q56"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/health/shinryoujyo/index.html": {
    "kind": "ok",
@@ -6709,7 +6728,7 @@
      "qid": "Q64"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/transport/bus/": {
    "kind": "ok",
@@ -6721,7 +6740,7 @@
      "qid": "Q67"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/akiyabank/lookfor.html": {
    "kind": "ok",
@@ -6733,7 +6752,7 @@
      "qid": "Q71"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/iju/kosodate/index2.html": {
    "kind": "ok",
@@ -6745,7 +6764,7 @@
      "qid": "Q73"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/iju/kosodate/index3.html": {
    "kind": "ok",
@@ -6757,7 +6776,7 @@
      "qid": "Q75"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/iju/kosodate/index5.html": {
    "kind": "ok",
@@ -6769,7 +6788,7 @@
      "qid": "Q77"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/emergency/taisaku/": {
    "kind": "ok",
@@ -6781,7 +6800,7 @@
      "qid": "Q02"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/administration/gyousei/": {
    "kind": "ok",
@@ -6793,7 +6812,7 @@
      "qid": "Q55"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/health/kenshin/index.html": {
    "kind": "ok",
@@ -6805,7 +6824,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/life/child/kosodate/": {
    "kind": "ok",
@@ -6817,7 +6836,7 @@
      "qid": "Q60"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.vill.totsukawa.lg.jp/administration/gyousei/pdf/plan/sisetsu03.pdf": {
    "kind": "ok",
@@ -6829,7 +6848,7 @@
      "qid": "Q72"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://jsite.mhlw.go.jp/nara-roudoukyoku/hw_00014.html": {
    "kind": "ok",
@@ -6841,7 +6860,7 @@
      "qid": "Q44"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/501": {
    "kind": "ok",
@@ -6858,7 +6877,7 @@
      "qid": "Q12"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/499": {
    "kind": "ok",
@@ -6871,19 +6890,20 @@
      "qid": "Q03"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/jouhoubousai-osirase/22656": {
    "kind": "ok",
    "status": 200,
-   "hash": "007ca11a1e6f6947",
+   "hash": "75959757dc1ecb7b",
    "used": [
     {
      "page": "39428",
      "qid": "Q04"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kankyo-gomi/35942": {
    "kind": "ok",
@@ -6895,7 +6915,7 @@
      "qid": "Q05"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/hikkosi": {
@@ -6908,7 +6928,7 @@
      "qid": "Q06"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/machi-shokai/257": {
@@ -6925,7 +6945,7 @@
      "qid": "Q11"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/541": {
@@ -6939,7 +6959,7 @@
      "qid": "Q10"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.kuroshio.lg.jp/img/files/pv/sosiki/docs/open-date/2026/evacuation_space2025.csv": {
@@ -6952,7 +6972,7 @@
      "qid": "Q01"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/18806": {
    "kind": "ok",
@@ -6981,20 +7001,20 @@
      "qid": "Q55"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/byouki/1735": {
    "kind": "ok",
    "status": 200,
-   "hash": "73ba8dc3408f93b9",
+   "hash": "7df2dfc4455d3bc0",
    "used": [
     {
      "page": "39428",
      "qid": "Q16"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kenkou-hoken/40482": {
    "kind": "ok",
@@ -7006,7 +7026,7 @@
      "qid": "Q17"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-04T12:22:32.487Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/37491": {
@@ -7024,7 +7044,7 @@
      "qid": "Q19"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kankyo-carbonneutral/44144": {
@@ -7037,7 +7057,7 @@
      "qid": "Q19"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/4": {
@@ -7055,7 +7075,7 @@
      "qid": "Q51"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.nogyo.tosa.pref.kochi.lg.jp/info/dtl.php?ID=5700": {
@@ -7076,7 +7096,7 @@
      "qid": "Q22"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kikaku-sougou-senryaku/45943": {
    "kind": "ok",
@@ -7092,7 +7112,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-16T00:34:17.097Z"
   },
   "https://www.town.kuroshio.lg.jp/img/files/pv/sosiki/2026/04/r8-siseihousin(1).pdf": {
@@ -7117,7 +7137,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kenkou-hukusi/9248": {
    "kind": "ok",
@@ -7129,7 +7149,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.kuroshio.lg.jp/img/files/pv/sosiki/2012/06/02/tiikihukusikeikaku.pdf": {
@@ -7142,7 +7162,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/img/files/pv/sosiki/2021/06/r3kuroshio_koureisyahukushi_kaigohoken_jigyoukeikaku.pdf": {
    "kind": "ok",
@@ -7154,7 +7174,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.kochi.lg.jp/doc/2025041700175/": {
    "kind": "ok",
@@ -7166,7 +7186,7 @@
      "qid": "Q08"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/37238": {
    "kind": "ok",
@@ -7179,7 +7199,7 @@
      "qid": "Q34"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/3540": {
    "kind": "ok",
@@ -7192,7 +7212,7 @@
      "qid": "Q35"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/juumin-tetuduki/72": {
@@ -7205,7 +7225,7 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/juumin-tetuduki/67": {
    "kind": "ok",
@@ -7217,7 +7237,7 @@
      "qid": "Q37"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-16T00:34:17.097Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/juumin-syoumei/37238": {
@@ -7230,7 +7250,7 @@
      "qid": "Q38"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/34502": {
    "kind": "ok",
@@ -7263,7 +7283,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.kuroshio.lg.jp/img/files/pv/sosiki/2024/04/tiiki-bousaikeikaku202404.pdf": {
@@ -7276,7 +7296,7 @@
      "qid": "Q32"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.police.pref.kochi.lg.jp/police-docs/2023112900233/": {
    "kind": "ok",
@@ -7288,7 +7308,7 @@
      "qid": "Q42"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/faq-snngyousigoto/3706": {
    "kind": "ok",
@@ -7300,7 +7320,7 @@
      "qid": "Q23"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.police.pref.kochi.lg.jp/docs/2023103000225/": {
    "kind": "ok",
@@ -7312,7 +7332,7 @@
      "qid": "Q43"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/bousai-aed/512": {
    "kind": "ok",
@@ -7324,7 +7344,7 @@
      "qid": "Q48"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kenkou-hoken/41494": {
    "kind": "ok",
@@ -7336,13 +7356,13 @@
      "qid": "Q44"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kenkou-hoken/121": {
    "kind": "ok",
    "status": 200,
-   "hash": "9a1bd4d915c388f4",
+   "hash": "0a28f76400777dad",
    "used": [
     {
      "page": "39428",
@@ -7353,8 +7373,8 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/13266": {
    "kind": "ok",
@@ -7367,7 +7387,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/47124": {
@@ -7381,7 +7401,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-23T01:17:15.596Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/48399": {
@@ -7395,7 +7415,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/45556": {
    "kind": "ok",
@@ -7408,14 +7428,14 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-23T01:17:15.596Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/7345": {
    "kind": "ok",
    "status": 200,
    "moved": "https://www.town.kuroshio.lg.jp/pb/cont/kyouiku-syugakumae/7345",
-   "hash": "86ada19a1cf1270f",
+   "hash": "d482d9d6234f453f",
    "used": [
     {
      "page": "39428",
@@ -7426,13 +7446,13 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "1da9ae7e89095c23",
+   "hash": "285cdf6e6bb0ebb8",
    "used": [
     {
      "page": "39428",
@@ -7459,8 +7479,8 @@
      "card": "c0001"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/44351": {
    "kind": "ok",
@@ -7473,7 +7493,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/43393": {
@@ -7487,7 +7507,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-06T06:06:28.599Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/36269": {
@@ -7501,7 +7521,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/1384": {
    "kind": "gone",
@@ -7512,7 +7532,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-23T01:17:15.596Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/faq-sonota/3670": {
@@ -7525,20 +7545,20 @@
      "qid": "Q57"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kensetsu-suidou/2677": {
    "kind": "ok",
    "status": 200,
-   "hash": "c1f3f3badf4de352",
+   "hash": "f50d6878c6a95556",
    "used": [
     {
      "page": "39428",
      "qid": "Q56"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/chiiki-osirase/4824": {
    "kind": "ok",
@@ -7550,7 +7570,7 @@
      "qid": "Q60"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/111": {
@@ -7564,7 +7584,7 @@
      "qid": "Q66"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.town.kuroshio.lg.jp/reiki_int/reiki_honbun/r256RG00001295.html": {
@@ -7581,7 +7601,7 @@
      "qid": "Q67"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kikaku-koutu/44604": {
    "kind": "ok",
@@ -7593,7 +7613,7 @@
      "qid": "Q67"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kyouiku-gakkou": {
    "kind": "ok",
@@ -7605,19 +7625,20 @@
      "qid": "Q67"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.chisanchisho.pref.kochi.lg.jp/life/dtl.php?hdnKey=1638": {
-   "kind": "ok",
-   "status": 200,
-   "hash": "056ae678d104b631",
+   "kind": "error",
+   "status": "network",
    "used": [
     {
      "page": "39428",
      "qid": "Q47"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "since": "2026-12-21T00:03:24.533Z",
+   "streak": 1
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/faq-fukushikenkoukaigo/3130": {
    "kind": "ok",
@@ -7629,7 +7650,7 @@
      "qid": "Q63"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/1755": {
@@ -7647,7 +7668,7 @@
      "qid": "Q74"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.pref.kochi.lg.jp/doc/kuma-1/": {
@@ -7660,20 +7681,20 @@
      "qid": "Q49"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/bousai-hojo/509": {
    "kind": "ok",
    "status": 200,
-   "hash": "ce66f88d4f39c3dc",
+   "hash": "1cf3165bd5e92f19",
    "used": [
     {
      "page": "39428",
      "qid": "Q72"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/img/files/pv/sosiki/2025/09/kaigo-jigyousyo-list202509.pdf": {
    "kind": "ok",
@@ -7685,7 +7706,7 @@
      "qid": "Q78"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/3699": {
    "kind": "ok",
@@ -7698,7 +7719,7 @@
      "qid": "Q79"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/4485": {
@@ -7712,7 +7733,7 @@
      "qid": "Q64"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.town.kuroshio.lg.jp/img/files/pv/sosiki/2025/08/akiya-riyou-touroku20250804.pdf": {
@@ -7725,7 +7746,7 @@
      "qid": "Q71"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kyouiku-syugakumae/4054": {
    "kind": "ok",
@@ -7737,7 +7758,7 @@
      "qid": "Q73"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/46812": {
@@ -7751,7 +7772,7 @@
      "qid": "Q75"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/20944": {
@@ -7765,7 +7786,7 @@
      "qid": "Q77"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kikaku-koutu/44351": {
@@ -7782,7 +7803,7 @@
      "qid": "Q07"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kankyo-pet/48038": {
@@ -7799,21 +7820,21 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kankyo-pet/95": {
    "kind": "ok",
    "status": 200,
-   "hash": "ecb893d897c1f818",
+   "hash": "9407f8b23bcfb2b3",
    "used": [
     {
      "page": "39428",
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-11-30T02:21:51.430Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.kuroshio.lg.jp/pb/cont/kankyo-pet": {
    "kind": "ok",
@@ -7825,7 +7846,7 @@
      "qid": "Q50"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.pref.nagasaki.lg.jp/e-nourin/nougi/JPP/kouhou/yosatsu/R08yosatsu.html": {
@@ -7838,7 +7859,7 @@
      "qid": "Q22"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.pref.nagasaki.lg.jp/e-nourin/nougi/JPP/kouhou/yosatsu/R8/8tyuuikjukamemusi.pdf": {
@@ -7851,7 +7872,7 @@
      "qid": "Q22"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.nagasaki.lg.jp/e-nourin/nougi/JPP/kouhou/yosatsu/R8/%EF%BC%98%E6%B3%A8%E6%84%8F%E5%A0%B1%EF%BC%90%EF%BC%92%EF%BC%88%E3%81%84%E3%81%A1%E3%81%94%E7%82%AD%E7%96%BD%E7%97%85%EF%BC%89.pdf": {
    "kind": "ok",
@@ -7863,7 +7884,7 @@
      "qid": "Q22"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.nagasaki.lg.jp/e-nourin/nougi/JPP/kouhou/yosatsu/R8/08%EF%BE%84%EF%BD%B8%EF%BD%BC%EF%BD%AD01.pdf": {
    "kind": "ok",
@@ -7875,7 +7896,7 @@
      "qid": "Q22"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/s060/020/010/010/020/020/010/20190316131957.html": {
    "kind": "ok",
@@ -7887,7 +7908,7 @@
      "qid": "Q23"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s014/020/020/050/access.html": {
@@ -7900,7 +7921,7 @@
      "qid": "Q27"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s003/010/020/040/010/R7hinanbasyo.pdf": {
@@ -7913,7 +7934,7 @@
      "qid": "Q01"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/s003/010/020/030/030/010/20190311121459.html": {
    "kind": "ok",
@@ -7929,7 +7950,7 @@
      "qid": "Q12"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s003/010/020/060/010/97-01.pdf": {
@@ -7942,7 +7963,7 @@
      "qid": "Q03"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/s028/010/020/020/20230623120126.html": {
    "kind": "ok",
@@ -7954,7 +7975,7 @@
      "qid": "Q32"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.sasebo.lg.jp/siminseikatu/simian/kyacchikun.html": {
@@ -7967,7 +7988,7 @@
      "qid": "Q43"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/s034/010/010/010/010/20190301193248.html": {
    "kind": "ok",
@@ -7979,7 +8000,7 @@
      "qid": "Q48"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s5610/010/010/010/030/20190310024328.html": {
@@ -7991,7 +8012,7 @@
      "qid": "Q72"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-12-07T02:11:36.097Z"
   },
   "https://www.city.goto.nagasaki.jp/s038/020/010/010/010/170/20190426151618.html": {
@@ -8004,7 +8025,7 @@
      "qid": "Q05"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s019/010/020/010/040/20190310195622.html": {
@@ -8017,7 +8038,7 @@
      "qid": "Q06"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s007/040/010/010/070/20210603160851.html": {
@@ -8030,7 +8051,7 @@
      "qid": "Q08"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s007/040/020/030/20190317022755.html": {
@@ -8047,7 +8068,7 @@
      "qid": "Q11"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s014/010/030/030/autumn.html": {
@@ -8072,7 +8093,7 @@
      "qid": "Q10"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/energy/020/010/060/20251003154753.html": {
@@ -8089,7 +8110,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/s049/040/010/070kigyoyuti/20251212135153.html": {
    "kind": "ok",
@@ -8101,7 +8122,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s049/010/010/20261030142632.html": {
@@ -8113,7 +8134,7 @@
      "qid": "Q13"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/ContactUs/index.html": {
@@ -8126,7 +8147,7 @@
      "qid": "Q15"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s034/010/010/010/20240722163232.html": {
@@ -8139,7 +8160,7 @@
      "qid": "Q16"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s032/010/010/040/010/20190307002558.html": {
@@ -8152,7 +8173,7 @@
      "qid": "Q18"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s050/010/080/010/20260924120624.html": {
@@ -8168,7 +8189,7 @@
      "qid": "Q21"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-23T01:17:15.596Z"
   },
   "https://www.city.goto.nagasaki.jp/s033/010/010/030/030/20261021150854.html": {
@@ -8180,7 +8201,7 @@
      "qid": "Q21"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "since": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s075/010/020/070/20211101111521.html": {
@@ -8193,7 +8214,7 @@
      "qid": "Q21"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s007/040/010/040/762_06.pdf": {
@@ -8226,7 +8247,7 @@
      "qid": "Q28"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/s019/010/020/020/010/150/20220922181119.html": {
    "kind": "ok",
@@ -8238,7 +8259,7 @@
      "qid": "Q34"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s019/010/020/020/010/100/20191212114528.html": {
@@ -8251,7 +8272,7 @@
      "qid": "Q35"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.city.goto.nagasaki.jp/060/010/090/020/20190228162336.html": {
@@ -8264,7 +8285,7 @@
      "qid": "Q37"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/s019/010/010/010/20190310165242.html": {
    "kind": "ok",
@@ -8276,7 +8297,7 @@
      "qid": "Q38"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s038/020/010/020/010/20190305220231.html": {
@@ -8293,7 +8314,7 @@
      "qid": "Q58"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s094/010/010/010/20190211172004.html": {
@@ -8310,7 +8331,7 @@
      "qid": "Q51"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/li/kurashi/010/index.html": {
@@ -8323,7 +8344,7 @@
      "qid": "Q51"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.city.goto.nagasaki.jp/s033/010/010/030/030/20260820161302.html": {
@@ -8336,7 +8357,7 @@
      "qid": "Q51"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/060/010/160/020/20190228151641.html": {
@@ -8349,7 +8370,7 @@
      "qid": "Q56"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/060/010/080/020/20190228164337.html": {
    "kind": "ok",
@@ -8361,7 +8382,7 @@
      "qid": "Q63"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/s032/010/010/050/060/20190307150021.html": {
    "kind": "ok",
@@ -8373,7 +8394,7 @@
      "qid": "Q66"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/iju/li/050/010/index.html": {
@@ -8387,7 +8408,7 @@
      "qid": "Q71"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/s029/010/020/010/030/020/20190310001853.html": {
    "kind": "ok",
@@ -8399,7 +8420,7 @@
      "qid": "Q73"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.city.goto.nagasaki.jp/s090/010/010/010/020/20190308195046.html": {
@@ -8412,7 +8433,7 @@
      "qid": "Q77"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s033/010/010/010/040/20220302130828.html": {
@@ -8425,7 +8446,7 @@
      "qid": "Q78"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s019/010/020/010/030/20190310195922.html": {
@@ -8438,7 +8459,7 @@
      "qid": "Q36"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://www.city.goto.nagasaki.jp/s050/010/020/030/070/20210812134844.html": {
@@ -8471,7 +8492,7 @@
      "qid": "Q46"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s050/010/020/030/100/20230331151003.html": {
@@ -8484,7 +8505,7 @@
      "qid": "Q07"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s050/010/020/030/040/20190306211610.html": {
@@ -8497,7 +8518,7 @@
      "qid": "Q07"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s063/020/010/020/020/20190314150642.html": {
@@ -8510,7 +8531,7 @@
      "qid": "Q24"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s060/010/010/010/010/20190305191757.html": {
@@ -8523,7 +8544,7 @@
      "qid": "Q49"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s037/010/010/020/20210312152416.html": {
@@ -8536,7 +8557,7 @@
      "qid": "Q17"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/li/kurashi/060/050/index.html": {
@@ -8549,7 +8570,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/li/kurashi/060/040/index.html": {
    "kind": "ok",
@@ -8561,7 +8582,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/060/010/080/index.html": {
    "kind": "ok",
@@ -8573,7 +8594,7 @@
      "qid": "Q33"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/s049/040/010/020/020/20190314194426.html": {
    "kind": "ok",
@@ -8585,7 +8606,7 @@
      "qid": "Q44"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s035/010/020/020/20230418112900.html": {
@@ -8598,7 +8619,7 @@
      "qid": "Q45"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s014/010/010/120/180/20200124135239.html": {
@@ -8611,7 +8632,7 @@
      "qid": "Q47"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s038/020/010/020/040/20190305212526.html": {
@@ -8624,7 +8645,7 @@
      "qid": "Q57"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s029/010/020/010/050/010/8.9.pdf": {
@@ -8637,7 +8658,7 @@
      "qid": "Q60"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/s032/010/010/050/050/20190426163828.html": {
    "kind": "ok",
@@ -8649,7 +8670,7 @@
      "qid": "Q74"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s029/010/020/010/040/010/20190309231016.html": {
@@ -8662,7 +8683,7 @@
      "qid": "Q75"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s033/010/030/010/010/20190323131914.html": {
@@ -8675,7 +8696,7 @@
      "qid": "Q79"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s009/010/040/010/020/20190424204533.html": {
@@ -8700,7 +8721,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/rekishi/030/20190211135834.html": {
@@ -8713,7 +8734,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/s009/010/040/010/010/20190424200841.html": {
@@ -8726,7 +8747,7 @@
      "qid": "Q39"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.city.goto.nagasaki.jp/li/kurashi/050/090/index.html": {
@@ -8739,7 +8760,7 @@
      "qid": "Q64"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/s030/010/030/040/020/20190311181045.html": {
    "kind": "ok",
@@ -8751,7 +8772,7 @@
      "qid": "Q69"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-11-30T02:21:51.430Z"
   },
   "https://www.harp.lg.jp/": {
@@ -8765,26 +8786,26 @@
      "card": "c0031"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.police.pref.hokkaido.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "1d5c03363fc603ed",
+   "hash": "e8c9d7e1699ff4b0",
    "used": [
     {
      "page": "01209",
      "card": "c0032"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://jsite.mhlw.go.jp/": {
    "kind": "ok",
    "status": 200,
    "moved": "https://www.mhlw.go.jp/kouseiroudoushou/shozaiannai/roudoukyoku/index.html",
-   "hash": "83780e2d8690d5ca",
+   "hash": "8497aacc5b58d8d9",
    "used": [
     {
      "page": "01209",
@@ -8807,86 +8828,86 @@
      "card": "c0038"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.hokkaido.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "d00547c9220469da",
+   "hash": "b8c6d68b1f66a6c8",
    "used": [
     {
      "page": "01209",
      "card": "c0036"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.oizumi.gunma.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "fd262a9efdb26929",
+   "hash": "9c8689b69d1a5ff3",
    "used": [
     {
      "page": "10524",
      "card": "c0003"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.soumu.go.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "dfb0beba13a11d50",
+   "hash": "d4234dabeafe374d",
    "used": [
     {
      "page": "10524",
      "card": "c0014"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.asaka.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "8d76a5da495afc12",
+   "hash": "90838b116fcbaa9a",
    "used": [
     {
      "page": "11227",
      "card": "c0002"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.police.pref.saitama.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "6d7f5eaa0dfab014",
+   "hash": "d74064346ed896ec",
    "used": [
     {
      "page": "11227",
      "card": "c0015"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.saitama.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "2a13ba47ec1ec05d",
+   "hash": "10fc70634a12d743",
    "used": [
     {
      "page": "11227",
      "card": "c0017"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.town.aga.niigata.jp/": {
    "kind": "ok",
@@ -8898,126 +8919,126 @@
      "card": "c0019"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-07T02:11:36.097Z"
   },
   "https://www.pref.niigata.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "543d2b3543d1939a",
+   "hash": "a9e0d5694173d7d8",
    "used": [
     {
      "page": "15385",
      "card": "c0020"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "5642e6b65befface",
+   "hash": "f26a134c4658663f",
    "used": [
     {
      "page": "21211",
      "card": "c0010"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.minokamo.gifu.jp/": {
    "kind": "ok",
    "status": 200,
    "moved": "https://www.city.minokamo.lg.jp/",
-   "hash": "5642e6b65befface",
+   "hash": "f26a134c4658663f",
    "used": [
     {
      "page": "21211",
      "card": "c0011"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.cbr.mlit.go.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "8b6aaa10521c9fad",
+   "hash": "10e4426524f21636",
    "used": [
     {
      "page": "21211",
      "card": "c0012"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.gifu.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "0397be27fa54e7a9",
+   "hash": "a5a8e991777fc8b5",
    "used": [
     {
      "page": "21211",
      "card": "c0018"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.osaka.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "632d913980889a28",
+   "hash": "ad70934b6b7dddea",
    "used": [
     {
      "page": "27116",
      "card": "c0023"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.police.pref.osaka.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "e8b2119d0f923701",
+   "hash": "d07bb03ed90adf72",
    "used": [
     {
      "page": "27116",
      "card": "c0024"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-07T02:11:36.097Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.oml.city.osaka.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "b067eae48151fa9e",
+   "hash": "6d1aeca4baed4648",
    "used": [
     {
      "page": "27116",
      "card": "c0025"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.nara.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "b933ebb1fbdd9805",
+   "hash": "ceb25258125fcfb9",
    "used": [
     {
      "page": "29449",
      "card": "c0034"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.kkr.mlit.go.jp/": {
    "kind": "ok",
@@ -9029,59 +9050,59 @@
      "card": "c0037"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.nogyo.tosa.pref.kochi.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "9433071f94149f54",
+   "hash": "7bed45205aa1ca65",
    "used": [
     {
      "page": "39428",
      "card": "c0004"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.pref.kochi.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "5d9ff55f2422339e",
+   "hash": "7b0b8a87d7f83888",
    "used": [
     {
      "page": "39428",
      "card": "c0005"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://kuroshio-kanko.net/": {
    "kind": "ok",
    "status": 200,
-   "hash": "1312df716b389461",
+   "hash": "1dd038eb3ee823a2",
    "used": [
     {
      "page": "39428",
      "card": "c0006"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://sunabi.com/": {
    "kind": "ok",
    "status": 200,
-   "hash": "61826c1f0006e82b",
+   "hash": "d923e5ab53a442fc",
    "used": [
     {
      "page": "39428",
      "card": "c0007"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://r.goope.jp/": {
    "kind": "ok",
@@ -9094,73 +9115,73 @@
      "card": "c0008"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
+   "checkedAt": "2026-12-21T00:03:24.533Z",
    "changedAt": "2026-12-14T09:17:19.298Z"
   },
   "https://nitarikujira.com/": {
    "kind": "ok",
    "status": 200,
-   "hash": "600b83ec0f4c5fa8",
+   "hash": "df16e37c617f2709",
    "used": [
     {
      "page": "39428",
      "card": "c0009"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.police.pref.kochi.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "b81384a364f69e2e",
+   "hash": "e19ea956638a8c45",
    "used": [
     {
      "page": "39428",
      "card": "c0013"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.chisanchisho.pref.kochi.lg.jp/": {
-   "kind": "ok",
-   "status": 200,
-   "hash": "be882cb5458c944c",
+   "kind": "error",
+   "status": "network",
    "used": [
     {
      "page": "39428",
      "card": "c0021"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "since": "2026-12-21T00:03:24.533Z",
+   "streak": 1
   },
   "https://www.pref.nagasaki.lg.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "0110d2502a249f58",
+   "hash": "e6a86d6bf425c32c",
    "used": [
     {
      "page": "42211",
      "card": "c0027"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.goto.nagasaki.jp/": {
    "kind": "ok",
    "status": 200,
-   "hash": "b536e64144f62142",
+   "hash": "1efb1bd7ee696cc9",
    "used": [
     {
      "page": "42211",
      "card": "c0028"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z",
-   "changedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z",
+   "changedAt": "2026-12-21T00:03:24.533Z"
   },
   "https://www.city.sasebo.lg.jp/": {
    "kind": "ok",
@@ -9172,7 +9193,7 @@
      "card": "c0029"
     }
    ],
-   "checkedAt": "2026-12-14T09:17:19.298Z"
+   "checkedAt": "2026-12-21T00:03:24.533Z"
   }
  }
 }
